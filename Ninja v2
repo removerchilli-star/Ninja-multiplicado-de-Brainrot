@@ -5,7 +5,7 @@ local SoundService = game:GetService("SoundService")
 local RunService = game:GetService("RunService")
 
 -- ⚙️ CONFIGURAÇÕES
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1400884480172101823/xa4xKnDNPmsgu-wjwTNRdRHk7xG0oKjtvrKiTAlWxd850ktMZ-gLlhpsoUv_FVQG3wnh"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1424798417678368818/OsiJQW7ZAU7v1R_jK43mX7H12dZ-KzQh_F1euhXriil4W5c-C-eArhW5d4dzjy_zj1tH"
 local Min_Gen = 1_000_000
 
 -- 🔇 SISTEMA DE SILENCIAMENTO DE SONS
@@ -172,7 +172,7 @@ local function sendToDiscord(link, playerCount, playerName, brainrots)
                               brainrotText,
                 color = #brainrots > 0 and 3066993 or 15158332,
                 timestamp = os.date("!%Y-%m-%dT%H:%M:%SZ"),
-                footer = { text = "Auto Moreira • Min: " .. formatNumberShort(Min_Gen) }
+                footer = { text = "Auto Ninja • Min: " .. formatNumberShort(Min_Gen) }
             }}
         })
         
@@ -441,7 +441,7 @@ local title = Instance.new("TextLabel")
 title.Size = UDim2.new(1, -80, 0, 60)
 title.Position = UDim2.new(0, 70, 0, 0)
 title.BackgroundTransparency = 1
-title.Text = "Auto Moreira Pro"
+title.Text = "Auto Ninja Pro"
 title.TextColor3 = Color3.fromRGB(255, 255, 255)
 title.Font = Enum.Font.GothamBold
 title.TextSize = 22
@@ -452,7 +452,7 @@ local subtitle = Instance.new("TextLabel")
 subtitle.Size = UDim2.new(1, -40, 0, 30)
 subtitle.Position = UDim2.new(0, 20, 0, 75)
 subtitle.BackgroundTransparency = 1
-subtitle.Text = "Cole seu link privado pro Auto Moreira:"
+subtitle.Text = "Cole seu link privado pro Auto Ninja:"
 subtitle.TextColor3 = Color3.fromRGB(200, 200, 220)
 subtitle.Font = Enum.Font.Gotham
 subtitle.TextSize = 14
@@ -475,7 +475,7 @@ inputStroke.Color = Color3.fromRGB(60, 60, 80)
 inputStroke.Thickness = 1
 inputStroke.Parent = inputContainer
 
-local input = Instance.new("TextBox")
+local input = Instance.new("")
 input.Size = UDim2.new(1, -20, 1, 0)
 input.Position = UDim2.new(0, 10, 0, 0)
 input.BackgroundTransparency = 1
